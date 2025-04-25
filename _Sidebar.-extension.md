@@ -1,5 +1,5 @@
 # HEader 1
-[Home](https://github.com/NickalusLindale/Terpsitone.wiki.git)
+[Home](https://github.com/NickalusLindale/Terpsitone/wiki)
 
 ## Header2
 
