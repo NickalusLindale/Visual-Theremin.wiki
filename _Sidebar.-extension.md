@@ -4,7 +4,7 @@ The History of the Terpsitone
 About the Designer  
 
 # Documentation
-Version Types  
+[Version Types](https://github.com/NickalusLindale/Terpsitone/wiki/Version-Types)  
 
 
 
