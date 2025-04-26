@@ -1,6 +1,12 @@
-# Header 1
-[Home](https://github.com/NickalusLindale/Terpsitone/wiki)
+# [Home](https://github.com/NickalusLindale/Terpsitone/wiki)
+Who
+What
+Where
+Why
 
-## Header2
+# Documentation
 
-Test
+
+# Appendix
+References
+Tutorials and Helpful Resources
