@@ -1,10 +1,12 @@
 # [Home](https://github.com/NickalusLindale/Terpsitone/wiki)
-Who  
-What  
-Where  
-Why  
+The Terpsitone Project  
+Project Roadmap  
+The History of the Terpsitone  
+About the Designer  
 
 # Documentation
+Version Types  
+
 
 
 # Appendix
