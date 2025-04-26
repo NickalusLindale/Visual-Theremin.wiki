@@ -9,5 +9,5 @@ About the Designer
 
 
 # Appendix
-References  
+[References](https://github.com/NickalusLindale/Terpsitone/wiki/References)  
 Tutorials and Helpful Resources  
