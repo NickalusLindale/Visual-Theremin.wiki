@@ -1,12 +1,12 @@
 # [Home](https://github.com/NickalusLindale/Terpsitone/wiki)
-Who
-What
-Where
-Why
+Who  
+What  
+Where  
+Why  
 
 # Documentation
 
 
 # Appendix
-References
-Tutorials and Helpful Resources
+References  
+Tutorials and Helpful Resources  
