@@ -21,7 +21,7 @@ tktk
 **Date Published:** Unknown  
 **Date Accessed:** April 24, 2025  
 **Comments:**  
-*     Cursory look of the terpsitone history. More historical context rather than mechanical application  
+* Cursory look of the terpsitone history. More historical context rather than mechanical application  
 
 **Link:** [Original](https://120years.net/the-terpsitoneleon-termenusaussr1930/) | [Archived](https://web.archive.org/web/20250428190931/https://120years.net/the-terpsitoneleon-termenusaussr1930/)
 
