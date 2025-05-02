@@ -1,0 +1,1 @@
+The first iteration of the project. This project folder is the barebones of what the project will end up being. The main objective of this build is to create the connectivity between TouchDesigner and MaxMSP.
