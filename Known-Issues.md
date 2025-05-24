@@ -13,7 +13,6 @@ Please check here before submitting a new issue or troubleshooting unexpected be
 **Cause**: No frame data latching to hold variables, math OPs can be optimized.  
 **Workarounds**:
 - Try reducing resolution of the video input
-- Use native Apple Silicon builds of TouchDesigner if available
 - Force CPU decoding instead of GPU via TOP settings
 
 ---
