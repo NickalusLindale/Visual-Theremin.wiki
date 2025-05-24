@@ -1,6 +1,6 @@
-# [Home](https://github.com/NickalusLindale/Terpsitone/wiki)
+# [Home](https://github.com/NickalusLindale/Visual-Theremin/wiki)
 Project Roadmap  
-The History of the Terpsitone  
+The History of the Theremin  
 About the Designer  
 
 # Documentation
